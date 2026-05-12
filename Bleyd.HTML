@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Блог Блейда — учись кайфовать</title>
+  <style>
+    /* --- СОВРЕМЕННАЯ РАМКА ДЛЯ ТЕКСТА --- */
+    .cta-button {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-size: 1.1em; font-weight: 600; color: white;
+      background: linear-gradient(45deg, #d62728, #ffcc00);
+      padding: 40px 55px; border-radius: 40px; border: none;
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+      display: inline-block; margin: 30px auto; transition: all 0.3s ease;
+    }
+    .cta-button:hover {
+      transform: translateY(-5px) scale(1.03);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+    }
+
+    /* --- ФОН ТОЛЬКО В ШАПКЕ --- */
+    header {
+      background-color: rgba(255, 255, 255, 0.9);
+      background-image: url('background-pattern.png'), url('women-swimsuits.jpg');
+      background-size: cover, cover;
+      background-position: center, center;
+      background-blend-mode: multiply, normal;
+      background-repeat: no-repeat;
+      padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    /* --- ГЛАВНЫЙ ЭКРАН --- */
+    .hero {
+      text-align: center; padding: 80px 20px;
+      background: rgba(255,255,255,.8); position: relative;
+    }
+    .hero h2 { color: #1f77b4; font-size: 2.8em; margin-bottom: 30px; }
+    .hero::before {
+      content: ''; position: absolute; top: -30px; left: 50%;
+      transform: translateX(-50%);
+      border-top: 30px solid #d62728;
+      border-left: 40px solid transparent;
+      border-right: 40px solid transparent;
+    }
+
+    /* --- ФОТОГРАФИЯ И ОТРАЖЕНИЕ --- */
+    .image-wrapper { text-align: center; margin-bottom: 30px; }
+    .king-photo {
+      width: 300px; border-radius: 15px;
+      border: 8px solid #ffcc00; box-shadow: 0 6px 15px rgba(0,0,0,.1);
+      position: relative; z-index: 1;
+    }
+    .reflection {
+      margin-top: -8px;
+      width: calc(100% + 16px); height: 60%; overflow: hidden;
+      margin-left: auto; margin-right: auto;
+    }
+    .reflection img { width: 100%; transform: scaleY(-1); opacity: .4; }
+
+    /* --- СЕКЦИИ --- */
+    .section { padding: 40px 20px; max-width: 900px; margin: auto; }
+    .section h3 { color: #1f77b4; border-left: 5px solid #d62728; padding-left: 10px; }
+    .about-img img { display: block; margin-left: auto; margin-right: auto; max-width: 100%; height: auto; }
+
+    /* --- КУРСЫ --- */
+    .courses ul { list-style-type: none; padding-left: 0; }
+    .courses li { background: #fff3e0; padding: 10px; margin-bottom: 10px; border-left: 4px solid #ffcc00; }
+    .courses button {
+      background-color: #d62728; color: white; border: none;
+      padding: 12px 25px; font-size: 1em; cursor: pointer;
+      transition: background .3s;
+    }
+    .courses button:hover { background-color: #b31b1b; }
+
+    /* --- ОТЗЫВЫ И ФОРМА --- */
+    .reviews form {
+      max-width: 600px; margin: auto;
+      background: rgba(255,255,255,.9); padding: 20px;
+      border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,.1);
+    }
+    .reviews input, .reviews textarea {
+      width: calc(100% - 22px); padding: 12px;
+      margin-bottom: 15px; border-radius: 6px;
+      border: none; box-shadow: inset 0 1px 3px rgba(0,0,0,.1);
+    }
+    .reviews button[type="submit"] {
+      background-color: #1f77b4; color: white;
+      border-radius: 6px;
+    }
+    .reviews button[type="submit"]:hover { background-color: #175a8c; }
+
+    /* --- ТЕСТИМОНИАЛЫ --- */
+    .testimonials p {
+      background-color: rgba(255,255,255,.8);
+      padding: 15px; margin-bottom: 10px;
+      border-left: 4px solid #ffcc00;
+    }
+
+    /* --- ПОРТФОЛИО (ГАЛЕРЕЯ) --- */
+    .portfolio {
+      display: flex; flex-wrap: wrap;
+      gap: 15px; justify-content: center;
+    }
+    .portfolio img {
+      width: calc(33% - 10px); max-width: 300px;
+      height: auto; border-radius: 8px;
+      transition-property: transform, box-shadow;
+      transition-duration: .3s; transition-timing-function: ease;
+      box-shadow: 0 4px 8px rgba(0,0,0,.1);
+    }
+  </style>
+</head>
+<body>
+<header>
+   <h1>Блейд — ротвейлер-философ</h1>
+   <nav>
+     <a href="#about">О Блейде</a>
+     <a href="#courses">Курсы</a>
+     <a href="#reviews">Отзывы</a>
+     <a href="#portfolio">Портфолио</a>
+   </nav>
+</header>
+<section class="hero">
+   <h2>Учись радоваться жизни и ничего не делать</h2>
+   <div class="image-wrapper">
+     <img src="blade.jpg" alt="Блейд" class="king-photo">
+   </div>
+   <p class="cta-button">Запишись на курс по кайфовой жизни от Блейда!</p>
+</section>
+<section class="section" id="about">
+   <h3>О Блейде</h3>
+   <p>Блейд — не просто ротвейлер. Это мастер лени и радости. Он знает, как получать удовольствие от каждого дня и делится этим знанием на своих курсах.</p>
+   <div class="about-img"><img src="blade-about.jpg" alt="Блейд о себе"></div>
+</section>
+<section class="section courses" id="courses">
+   <h3>Курсы по кайфовой жизни</h3>
+   <p>На курсе вы научитесь:</p>
+   <ul>
+     <li>Лежать с пользой для души</li>
+     <li>Радоваться мелочам</li>
+     <li>Ничего не делать с удовольствием</li>
+   </ul>
+   <button>Записаться на курс</button>
+</section>
+<section class="section reviews" id="reviews">
+   <h3>Отзывы и форма обратной связи</h3>
+   <form>
+     <input type="text" placeholder="Ваше имя">
+     <textarea placeholder="Ваш отзыв"></textarea>
+     <button type="submit">Отправить</button>
+   </form>
+   <div class="testimonials">
+     <p>"Блейд научил меня отдыхать по-настоящему!" — Иван</p>
+     <p>"Теперь я сплю больше и не переживаю!" — Мария</p>
+   </div>
+</section>
+<section class="section portfolio" id="portfolio">
+   <h3>Портфолио Блейда</h3>
+   <div class="portfolio">
+     <img src="blade1.jpg" alt="Блейд">
+     <img src="blade2.jpg" alt="Блейд">
+     <img src="blade3.jpg" alt="Блейд">
+   </div>
+</section>
+<footer><p>© Блог Блейда. Учись кайфовать!</p></footer>
+</body>
+</html>
